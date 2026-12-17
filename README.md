@@ -1,2 +1,1 @@
-# AuthAndUpdate
-update checker repo
+Good
